@@ -77,8 +77,8 @@ Bu materyal, Kapadokya Üniversitesi Bilişim Teknolojilerine Giriş (BLT105) de
 
 ## 👩‍🏫 Hazırlayan
 
-**Hatice Tekiş**  
-Öğr. Gör., Kapadokya Üniversitesi
+**Öğr. Gör. Hatice Tekiş**  
+Kapadokya Üniversitesi
 
 ---
 
